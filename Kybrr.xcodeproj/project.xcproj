@@ -11,6 +11,7 @@
     ],
   },
   "files": [
+    { "path": "README.md", "target-membership": [ "Kybrr/resources" ] },
     { "kind": "folder", "path": "Kybrr", "target-membership": [ "Kybrr" ] },
     {
       "kind": "group",

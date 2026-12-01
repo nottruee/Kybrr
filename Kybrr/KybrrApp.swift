@@ -6,12 +6,14 @@
 //
 
 import SwiftUI
+import SwiftData
 
 @main
 struct KybrrApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            LockGate()
         }
+        .modelContainer(for: Entry.self)
     }
 }
